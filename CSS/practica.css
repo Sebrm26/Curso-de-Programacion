@@ -1,0 +1,28 @@
+p {
+  color:red;
+  background-color: beige;
+}
+
+.especial{
+  background-color: blue;
+  color: whitesmoke;
+} 
+
+.titular{
+  font-size: 34px;
+}
+
+#enunciado{
+  background-color: burlywood;
+  color: chocolate;
+}
+
+h1#principal.especial{
+  background-color: darksalmon;
+  color: khaki;
+}
+
+.contenedor>p{
+  background-color: blanchedalmond;
+  color: black;
+}
